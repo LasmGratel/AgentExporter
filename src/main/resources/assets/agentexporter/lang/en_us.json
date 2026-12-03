@@ -1,0 +1,13 @@
+{
+  "itemGroup.agentexporter": "Example Mod Tab",
+  "block.agentexporter.example_block": "Example Block",
+  "item.agentexporter.example_item": "Example Item",
+
+  "agentexporter.configuration.title": "Agent Exporter Configs",
+  "agentexporter.configuration.section.agentexporter.common.toml": "Agent Exporter Configs",
+  "agentexporter.configuration.section.agentexporter.common.toml.title": "Agent Exporter Configs",
+  "agentexporter.configuration.items": "Item List",
+  "agentexporter.configuration.logDirtBlock": "Log Dirt Block",
+  "agentexporter.configuration.magicNumberIntroduction": "Magic Number Text",
+  "agentexporter.configuration.magicNumber": "Magic Number"
+}
