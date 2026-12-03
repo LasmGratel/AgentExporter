@@ -2,7 +2,10 @@
   "required": true,
   "package": "dev.lasm.agentexporter.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": [
+    "LootModifierManagerAccessor",
+    "NeoForgeEventHandlerAccessor"
+  ],
   "injectors": {
     "defaultRequire": 1
   },

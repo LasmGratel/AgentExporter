@@ -1,13 +1,14 @@
 {
-  "itemGroup.agentexporter": "Example Mod Tab",
-  "block.agentexporter.example_block": "Example Block",
-  "item.agentexporter.example_item": "Example Item",
-
-  "agentexporter.configuration.title": "Agent Exporter Configs",
-  "agentexporter.configuration.section.agentexporter.common.toml": "Agent Exporter Configs",
-  "agentexporter.configuration.section.agentexporter.common.toml.title": "Agent Exporter Configs",
-  "agentexporter.configuration.items": "Item List",
-  "agentexporter.configuration.logDirtBlock": "Log Dirt Block",
-  "agentexporter.configuration.magicNumberIntroduction": "Magic Number Text",
-  "agentexporter.configuration.magicNumber": "Magic Number"
+  "agentexporter.configuration.title": "Agent Exporter",
+  "agentexporter.configuration.section.agentexporter.common.toml": "Agent Exporter",
+  "agentexporter.configuration.section.agentexporter.common.toml.title": "Agent Exporter",
+  "agentexporter.configuration.outputDir": "Output directory",
+  "agentexporter.configuration.includeRawJson": "Include raw JSON",
+  "agentexporter.configuration.autoExportOnServerStart": "Export on server start",
+  "agentexporter.configuration.haltAfterAutoExport": "Stop server after automatic export",
+  "agentexporter.configuration.jeiSkipCategories": "JEI categories to skip",
+  "agentexporter.configuration.jeiMaxRecipesPerCategory": "Max recipes per JEI category",
+  "agentexporter.configuration.jeiMillisPerTick": "JEI pass time per tick (ms)",
+  "agentexporter.configuration.analysisExcludedTypes": "Recipe types ignored by analysis",
+  "agentexporter.configuration.analysisExtraSeeds": "Extra tier-0 resources"
 }

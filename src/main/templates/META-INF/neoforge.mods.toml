@@ -46,7 +46,8 @@ authors="Lasm Gratel"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Example mod description.
+Exports recipes (after KubeJS), JEI recipe views, loot tables, advancements, worldgen and a progression
+analysis into a SQLite database, for designing quest books. Run /agentexport in a singleplayer world.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
@@ -91,3 +92,10 @@ config="${mod_id}.mixins.json"
 # stop your mod loading on the server for example.
 #[features.${mod_id}]
 #openGLVersion="[3.2,)"
+
+[[dependencies.${mod_id}]]
+    modId="jei"
+    type="optional"
+    versionRange="[19,)"
+    ordering="AFTER"
+    side="CLIENT"
